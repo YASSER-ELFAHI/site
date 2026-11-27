@@ -1,0 +1,37 @@
+h1{
+    text-transform: uppercase;
+    font-family: sans-serif;
+    color: green;
+    background: red;
+}
+img{
+    width: 100px;
+}
+div{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+
+p{
+    background: whitesmoke;
+}
+
+label{
+    background: orange;
+}
+input{
+    background: red;
+}
+button{
+    background: blue;
+}
+
+.titre2{
+    background: #000;
+}
+
+iframe{
+    background: #000;
+    margin-left: 500px;
+}
